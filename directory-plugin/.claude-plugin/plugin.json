@@ -5,6 +5,10 @@
   "description": "Find and fix MEP clashes in Autodesk Revit with BAMROC Move and Bend by Vavetek: a skill that explains how to use the BAMROC tools safely. Needs the BAMROC MCP server from the BAMROC AI Connector on Windows.",
   "author": { "name": "VAVETEK AI PRIVATE LIMITED", "email": "info@vavetek.ai", "url": "https://vavetek.ai" },
   "homepage": "https://vavetek.ai/bamroc-mcp-server-documentation/",
+  "documentationUrl": "https://vavetek.ai/bamroc-mcp-server-documentation/",
+  "supportUrl": "https://vavetek.ai/contact-us/",
+  "privacyPolicyUrl": "https://vavetek.ai/bamroc-mcp-server-documentation/#privacy",
+  "termsOfServiceUrl": "https://vavetek.ai/terms-of-service/",
   "repository": "https://github.com/VAVETEKAI/bamroc-mcp",
   "license": "LicenseRef-Proprietary",
   "keywords": ["revit", "bim", "mep", "clash-detection", "bamroc", "autodesk"]
