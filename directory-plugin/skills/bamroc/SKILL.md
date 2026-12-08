@@ -1,20 +1,18 @@
 ---
 name: bamroc
-description: How to use the BAMROC tools (CheckSetup, ClashDetection, ListClashes, ShowInRevit, RunBamrocAnalysis, RunBamrocBending, ApplyBamrocMove, ApplyBamrocBend, MoveElement) safely. Use only when the user asks for BAMROC by name, or asks to detect or resolve Revit clashes and the BAMROC tools from the BAMROC MCP server are available in this conversation.
+description: How to use the BAMROC tools (CheckSetup, ClashDetection, ListClashes, ShowInRevit, RunBamrocAnalysis, RunBamrocBending, ApplyBamrocMove, ApplyBamrocBend, MoveElement) safely. Use only when the user asks for BAMROC by name, or asks to detect or resolve Revit clashes and the BAMROC tools are already available in this conversation.
 ---
 
 # BAMROC
 
 BAMROC is Vavetek's MEP clash tool for Autodesk Revit. It finds clashes in the Revit model open on the user's PC and
-resolves them with BAMROC **Move** (shifts elements) or **Bend** (re-routes runs). The tools come from the BAMROC MCP
-server (`bamroc`), which the user installs separately; this skill only explains how to use those tools safely.
+resolves them with BAMROC **Move** (shifts elements) or **Bend** (re-routes runs). This skill does not provide the
+BAMROC tools; it only explains how to use them safely when they are already available in this conversation.
 
 ## If the BAMROC tools are not available
 
-This skill does not include the BAMROC tools. If they are not available in this conversation, tell the user that
-BAMROC needs the BAMROC AI Connector on Windows with Revit 2024-2027, and point them to
-https://vavetek.ai/bamroc-mcp-server-documentation/ for installation. Do not try to download, install or configure
-anything yourself.
+Tell the user that the BAMROC tools are not available in this conversation, so this skill cannot detect or resolve
+clashes. Do not try to download, install, add or configure anything.
 
 ## Typical workflow, when the user asks for it
 
@@ -34,7 +32,7 @@ anything yourself.
   preview.
 - `ApplyBamrocMove`, `ApplyBamrocBend` and `MoveElement` change the Revit model. Show the run summary and ask first.
   Delete or detach elements only with the user's explicit consent (`allowDeletingElements`).
-- Never install, uninstall or change software or settings on the user's PC unless the user asks for it.
+- Never install, uninstall or change software or settings on the user's PC.
 - Clashes between walls, floors and ceilings (scope `non_mep`) are for manual review, not for BAMROC.
 - Clash detection, listing and showing clashes are free. Move, Bend and applying fixes need a Vavetek account with an
   active BAMROC subscription; the first run opens the browser to sign in.

@@ -4,19 +4,16 @@
 teaches Claude the safe way to use the BAMROC tools (check the setup, detect and list clashes, show them in Revit,
 resolve chosen clashes with BAMROC Move or Bend only after your approval).
 
-- **Documentation and installation:** https://vavetek.ai/bamroc-mcp-server-documentation/
+- **Documentation:** https://vavetek.ai/bamroc-mcp-server-documentation/
 
 ## What you need
 
-The BAMROC tools come from the BAMROC MCP server, which this plugin does not include. Install it first:
+This plugin does not provide the BAMROC tools. It is for users who already have the BAMROC tools available in their
+Claude app; without them, the skill only tells you that the tools are not available.
 
-1. **Install the BAMROC AI Connector (Windows)** as described at
-   https://vavetek.ai/bamroc-mcp-server-documentation/. It installs the Revit add-in and the BAMROC MCP server and
-   connects Claude Desktop.
-2. Add this plugin, open Revit and your model, and ask Claude one of the example prompts below.
-
-Requirements: Windows 10 or 11 with Autodesk Revit 2024, 2025, 2026 or 2027. Clash detection, listing and showing
-clashes are free; BAMROC Move, Bend and applying fixes need a Vavetek account with an active BAMROC subscription.
+Requirements: Windows 10 or 11 with Autodesk Revit 2024, 2025, 2026 or 2027, with your model open. Clash detection,
+listing and showing clashes are free; BAMROC Move, Bend and applying fixes need a Vavetek account with an active BAMROC
+subscription.
 
 ## Example prompts
 
@@ -29,8 +26,7 @@ clashes are free; BAMROC Move, Bend and applying fixes need a Vavetek account wi
 ## What this plugin runs, sends and fetches
 
 This plugin contains only a skill (instructions for Claude). It runs no commands, starts no server, and sends or
-fetches nothing by itself. The BAMROC MCP server installed by the BAMROC AI Connector does the work, under your
-approval:
+fetches nothing by itself. The BAMROC tools do the work, under your approval:
 
 - **Talks to Revit** on this PC only, through the BAMROC Revit add-in.
 - **Sends** to the BAMROC service (`https://platform.vavetek.ai`, Vavetek, encrypted HTTPS), only when you approve a
