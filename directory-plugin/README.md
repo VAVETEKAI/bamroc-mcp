@@ -45,8 +45,8 @@ Full policy: https://vavetek.ai/bamroc-mcp-server-documentation/#privacy
   Windows user name and element parameters are never sent.
 - **Usage and storage:** the geometry is used only to compute the prediction you asked for. Your project data is
   never used to train our AI.
-- **Third-party sharing:** none, except the infrastructure providers that host the service and the downloads.
-- **Data retention:** project data is deleted automatically after processing.
+- **Third-party sharing:** none, except the infrastructure providers that host the service.
+- **Data retention:** project data is kept on Vavetek's servers for at most 24 hours, then deleted automatically.
 - **Contact:** VAVETEK AI PRIVATE LIMITED, New Delhi, India. info@vavetek.ai
 
 ## Support

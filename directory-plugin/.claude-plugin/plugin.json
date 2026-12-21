@@ -9,7 +9,6 @@
   "supportUrl": "https://vavetek.ai/contact-us/",
   "privacyPolicyUrl": "https://vavetek.ai/bamroc-mcp-server-documentation/#privacy",
   "termsOfServiceUrl": "https://vavetek.ai/terms-of-service/",
-  "repository": "https://github.com/VAVETEKAI/bamroc-mcp",
   "license": "LicenseRef-Proprietary",
   "keywords": ["revit", "bim", "mep", "clash-detection", "bamroc", "autodesk"]
 }
